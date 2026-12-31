@@ -1,0 +1,2 @@
+Place the existing portrait photo in this folder and name it profile.jpg.
+The website will then display it automatically.
